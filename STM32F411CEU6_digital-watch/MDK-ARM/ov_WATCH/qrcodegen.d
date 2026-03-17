@@ -1,0 +1,9 @@
+ov_watch\qrcodegen.o: ..\Middlewares\LVGL\GUI\lvgl\src\extra\libs\qrcode\qrcodegen.c
+ov_watch\qrcodegen.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\assert.h
+ov_watch\qrcodegen.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\limits.h
+ov_watch\qrcodegen.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+ov_watch\qrcodegen.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\string.h
+ov_watch\qrcodegen.o: ..\Middlewares\LVGL\GUI\lvgl\src\extra\libs\qrcode\qrcodegen.h
+ov_watch\qrcodegen.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+ov_watch\qrcodegen.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\stddef.h
+ov_watch\qrcodegen.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\stdint.h

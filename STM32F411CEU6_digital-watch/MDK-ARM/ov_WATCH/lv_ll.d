@@ -1,0 +1,11 @@
+ov_watch\lv_ll.o: ..\Middlewares\LVGL\GUI\lvgl\src\misc\lv_ll.c
+ov_watch\lv_ll.o: ..\Middlewares\LVGL\GUI\lvgl\src\misc\lv_ll.h
+ov_watch\lv_ll.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\stdint.h
+ov_watch\lv_ll.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\stddef.h
+ov_watch\lv_ll.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+ov_watch\lv_ll.o: ..\Middlewares\LVGL\GUI\lvgl\src\misc\lv_mem.h
+ov_watch\lv_ll.o: ..\Middlewares\LVGL\GUI\lvgl\src\misc\../lv_conf_internal.h
+ov_watch\lv_ll.o: ..\Middlewares\LVGL\GUI\lvgl\src\misc\../lv_conf_kconfig.h
+ov_watch\lv_ll.o: ../Middlewares/LVGL/GUI/lvgl/examples/porting/../../lv_conf.h
+ov_watch\lv_ll.o: C:\xiazai\keil\ARM\ARMCC\Bin\..\include\string.h
+ov_watch\lv_ll.o: ..\Middlewares\LVGL\GUI\lvgl\src\misc\lv_types.h

@@ -1,0 +1,9 @@
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'C:\xiazai\keil\ARM\ARMCC\Bin'
+Build target 'IAP_F411'
+compiling ymodem.c...
+linking...
+Program Size: Code=12408 RO-data=15616 RW-data=36 ZI-data=2636  
+FromELF: creating hex file...
+After Build - User command #2: fromelf --bin -o "c:\xiazai\stm32\lvgl\7.IAP_F411\MDK-ARM\IAP_F411\IAP_F411.bin" "c:\xiazai\stm32\lvgl\7.IAP_F411\MDK-ARM\IAP_F411\IAP_F411.axf
+".\IAP_F411\IAP_F411.axf" - 0 Error(s), 0 Warning(s).
+Build Time Elapsed:  00:00:03
